@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Progress -->
+    <TextView
+        android:id="@+id/tv_progress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="5"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Pertanyaan -->
+    <TextView
+        android:id="@+id/tv_pertanyaan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Pilihan jawaban -->
+    <Button
+        android:id="@+id/btn_a"
+        style="@style/MyButton"
+        android:backgroundTint="#E3F2FD"/>
+
+    <Button
+        android:id="@+id/btn_b"
+        style="@style/MyButton"
+        android:backgroundTint="#E3F2FD"/>
+
+    <Button
+        android:id="@+id/btn_c"
+        style="@style/MyButton"
+        android:backgroundTint="#E3F2FD"/>
+
+    <Button
+        android:id="@+id/btn_d"
+        style="@style/MyButton"
+        android:backgroundTint="#E3F2FD"/>
+
+</LinearLayout>

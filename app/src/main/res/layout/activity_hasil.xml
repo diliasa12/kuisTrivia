@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tv_emoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="72sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        style="@style/TitleText"
+        android:id="@+id/tv_judul_hasil"
+        android:text="Kuis Selesai!"/>
+
+    <TextView
+        android:id="@+id/tv_skor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_keterangan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="#666666"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        style="@style/MyButton"
+        android:id="@+id/btn_ulangi"
+        android:text="Ulangi Kuis"/>
+
+    <Button
+        style="@style/MyButton"
+        android:id="@+id/btn_kembali"
+        android:text="Kembali ke Menu"
+        android:backgroundTint="#FFC107"/>
+
+</LinearLayout>
